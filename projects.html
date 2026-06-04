@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects | Adam George</title>
+  <meta name="description" content="Project work by Adam George: current research on country-specific ecological macroeconomic modelling (DEFINE-Albania, DEFINE-Philippines, DEFINE-UK) and integrated epidemiological-economic modelling, and his completed PhD thesis on UK climate policy.">
+  <meta name="author" content="Adam George">
+  <meta name="theme-color" content="#1a8043">
+  <link rel="canonical" href="https://adamgeorge.me/projects.html">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <!-- Open Graph / social sharing -->
+  <meta property="og:title" content="Projects | Adam George">
+  <meta property="og:description" content="Current research on country-specific ecological macroeconomic modelling (DEFINE-Albania, DEFINE-Philippines, DEFINE-UK) and integrated epidemiological-economic modelling, and a completed PhD thesis on UK climate policy.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://adamgeorge.me/projects.html">
+  <meta property="og:image" content="https://adamgeorge.me/assets/profile.jpg">
+  <meta property="og:image:alt" content="Adam George">
+  <meta property="og:site_name" content="Adam George">
+  <meta property="og:locale" content="en_GB">
+  <meta name="twitter:card" content="summary">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav" aria-label="Primary">
+      <a class="nav-brand" href="index.html">Adam George</a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="projects.html" class="active">Projects</a></li>
+        <li><a href="cv.html">CV</a></li>
+        <li><a href="contact.html">Contact Me</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Project Work</h1>
+
+    <!--
+      PROJECT TABS (two levels).
+      L1 = Ongoing / Completed. L2 = project strands (under each). To add a project, add a
+      <button class="tab" role="tab" id="tab-NAME" aria-controls="panel-NAME"
+      aria-selected="false" tabindex="-1">Label</button> to a .tablist, plus a
+      matching <section class="tabpanel" role="tabpanel" id="panel-NAME"
+      aria-labelledby="tab-NAME" tabindex="0" hidden> … </section>. nav.js wires up
+      switching, keyboard support, nesting and #hash deep-links automatically.
+    -->
+    <div class="tabs">
+      <div class="tablist" role="tablist" aria-label="Project work">
+        <button class="tab" role="tab" id="tab-ongoing" aria-controls="panel-ongoing" aria-selected="true">Ongoing</button>
+        <button class="tab" role="tab" id="tab-completed" aria-controls="panel-completed" aria-selected="false" tabindex="-1">Completed</button>
+      </div>
+
+      <!-- ===== ONGOING ===== -->
+      <section class="tabpanel" role="tabpanel" id="panel-ongoing" aria-labelledby="tab-ongoing" tabindex="0">
+        <div class="tabs">
+          <div class="tablist" role="tablist" aria-label="Ongoing projects">
+            <button class="tab" role="tab" id="tab-country-models" aria-controls="panel-country-models" aria-selected="true">Country-specific ecological macroeconomic modelling</button>
+            <button class="tab" role="tab" id="tab-epi-econ" aria-controls="panel-epi-econ" aria-selected="false" tabindex="-1">Integrated epidemiological economic modelling</button>
+          </div>
+
+          <!-- Strand: country-specific modelling -->
+          <section class="tabpanel" role="tabpanel" id="panel-country-models" aria-labelledby="tab-country-models" tabindex="0">
+            <p>As part of the <a href="https://define-model.org/" target="_blank" rel="noopener"><strong>DEFINE (Dynamic Ecosystem-FINance-Economy)</strong></a> team I develop country-specific ecological stock-flow consistent (SFC) macrofinancial models, combining the DEFINE approach with country-specific empirical modelling. I am currently developing models for Albania, in collaboration with the <a href="https://www.soas.ac.uk/research/developing-ecological-macroeconomic-model-bank-albania" target="_blank" rel="noopener">Bank of Albania</a>, and the Philippines, with the Bangko Sentral ng Pilipinas, and extending the UK model, DEFINE-UK (see <a href="#completed">Completed</a>).</p>
+            <p>Each model is individually developed to reflect the unique macroeconomic, financial and ecological context of the country being modelled.</p>
+          </section>
+
+          <!-- Strand: epidemiological-economic modelling -->
+          <section class="tabpanel" role="tabpanel" id="panel-epi-econ" aria-labelledby="tab-epi-econ" tabindex="0" hidden>
+            <p>With the Jameel Institute at Imperial College London, alongside Ateneo de Manila University, I am contributing to the development of an integrated epidemiological-economic model that couples a compartmental epidemiological model with a stock-flow consistent (SFC) macroeconomic model in a single dynamical framework, parametrised for the Philippines.</p>
+
+            <p>The models are linked by two-way feedbacks (below): epidemiological outputs (infections, hospitalisations and deaths) reduce the population's propensity to consume and the available labour force, lowering consumption and GDP; in turn, changes in consumption and work alter contact rates and feed back into transmission. This lets the model explore the trade-off between infections and GDP loss under different behavioural responses.</p>
+
+            <figure>
+              <img src="assets/epi-sfc-integration.png" alt="Diagram of the two-way feedback between the economic model (consumption, labour force, GDP) and the epidemiological model (infections, hospitalisations, deaths), linked through contact rates and the propensity to consume">
+              <figcaption>Integration of the economic and epidemiological models: epidemiological outputs lower the propensity to consume and the labour force (red arrows), while economic activity feeds back into contact rates and transmission (blue arrows).</figcaption>
+            </figure>
+          </section>
+        </div>
+      </section>
+
+      <!-- ===== COMPLETED ===== -->
+      <section class="tabpanel" role="tabpanel" id="panel-completed" aria-labelledby="tab-completed" tabindex="0" hidden>
+        <div class="tabs">
+          <div class="tablist" role="tablist" aria-label="Completed projects">
+            <button class="tab" role="tab" id="tab-thesis" aria-controls="panel-thesis" aria-selected="true">PhD thesis</button>
+          </div>
+
+          <section class="tabpanel" role="tabpanel" id="panel-thesis" aria-labelledby="tab-thesis" tabindex="0">
+            <h2>Assessing Climate Policies in the UK: A Macro-financial Modelling approach</h2>
+            <p class="thesis-status"><span class="badge">Completed</span> PhD in Economics, SOAS University of London</p>
+            <p>My PhD thesis developed <strong>DEFINE-UK&nbsp;V1.0</strong>, an ecological stock-flow consistent macrofinancial model of the UK, and used it to assess the macroeconomic, financial and ecological effects of UK climate policy mixes. The model is now being extended (see <a href="#ongoing">Ongoing</a>).</p>
+
+            <p>The figure below summarises the structure of DEFINE-UK&nbsp;V1.0.</p>
+            <figure>
+              <img src="assets/define-uk-structure.png" alt="Diagram summarising the structure of the DEFINE-UK V1.0 model">
+              <figcaption>Structure of the DEFINE-UK&nbsp;V1.0 model.</figcaption>
+            </figure>
+
+            <p>The key channels which integrate the macroeconomic, financial and ecological systems are shown below:</p>
+            <figure>
+              <img src="assets/define-uk-channels.png" alt="Diagram of the channels integrating the macroeconomic, financial and ecological systems in DEFINE-UK V1.0">
+              <figcaption>Channels integrating the macroeconomic, financial and ecological systems.</figcaption>
+            </figure>
+
+            <p>The channels are:</p>
+            <ol class="channels">
+              <li><strong>The scale effect of economic activity:</strong> Representing how energy use is directly related to economic activity in the model. All else being equal, if there is more economic activity, then energy use will increase.</li>
+              <li><strong>The scale effect of energy use on electric emissions:</strong> Increased energy use leads to an increase in electricity use and emissions from electricity generation.</li>
+              <li><strong>The scale effect of energy use on non-electric emissions:</strong> Increased energy use leads to an increase in non-electric energy use and emissions from non-electric energy generation.</li>
+              <li><strong>Non-fossil power investment:</strong> Reduces the emissions from electricity generation by building non-fossil fuel based electricity generation capital.</li>
+              <li><strong>General green investment:</strong> This investment broadly captures investment in green capital, such as energy efficient buildings, electric appliances, and energy efficient machinery. This increases the stock of green capital relative to conventional capital. This in turn leads to a moderate reduction in the intensity of emissions from the use of non-fossil fuel energy, energy intensity and an increase in the electricity share of energy use. All effects together serve to dampen channels (1)&ndash;(3).</li>
+              <li><strong>Investment in energy efficiency and home electrification:</strong> This includes investment in housing energy efficiency and electrification improvements.</li>
+              <li><strong>Non-electric housing emissions:</strong> Housing emissions are not driven by economic activity but are instead primarily impacted by the quality of the housing stock with better energy efficiency and electrification of houses reducing these emissions.</li>
+              <li><strong>Housing electricity usage:</strong> With home improvements leading to greater electrification of homes this will increase electric emissions unless it is combined with an expansion of non-fossil power capital. Nevertheless, the net impact on emissions of these efficiency improvements is likely to be an overall reduction in emissions.</li>
+              <li><strong>The effects of sectoral income and wealth:</strong> Will affect the sectors' debt-service ratios while also directly affecting the financial position of banks and other financial corporations. These effects will impact the perceived credit-worthiness of these sectors.</li>
+              <li><strong>Credit constraints:</strong> Based on the perceived creditworthiness of the sector carrying out investments, banks will ration the availability of credit. This will constrain all types of investment in the model, including green investments.</li>
+            </ol>
+          </section>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>&copy; <span id="year"></span> Adam George &middot; <a href="mailto:ag98@soas.ac.uk">ag98@soas.ac.uk</a></span>
+      <nav class="footer-profiles" aria-label="Profiles and academic identifiers">
+        <a href="https://scholar.google.com/citations?user=ryYi6vgAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
+        <a href="https://orcid.org/0009-0004-4148-1864" target="_blank" rel="noopener">ORCID</a>
+        <a href="https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=9236712" target="_blank" rel="noopener">SSRN</a>
+        <a href="https://www.linkedin.com/in/adam-george-56853b10b/" target="_blank" rel="noopener">LinkedIn</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="nav.js"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

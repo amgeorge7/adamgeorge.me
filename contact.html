@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact Me | Adam George</title>
+  <meta name="description" content="Contact Adam George by email.">
+  <meta name="author" content="Adam George">
+  <meta name="theme-color" content="#1a8043">
+  <link rel="canonical" href="https://adamgeorge.me/contact.html">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <!-- Open Graph / social sharing -->
+  <meta property="og:title" content="Contact Me | Adam George">
+  <meta property="og:description" content="Contact Adam George by email.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://adamgeorge.me/contact.html">
+  <meta property="og:image" content="https://adamgeorge.me/assets/profile.jpg">
+  <meta property="og:image:alt" content="Adam George">
+  <meta property="og:site_name" content="Adam George">
+  <meta property="og:locale" content="en_GB">
+  <meta name="twitter:card" content="summary">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav" aria-label="Primary">
+      <a class="nav-brand" href="index.html">Adam George</a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="cv.html">CV</a></li>
+        <li><a href="contact.html" class="active">Contact Me</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Contact Me</h1>
+    <p class="lead">The best way to reach me is by email. I will aim to reply as soon as possible.</p>
+
+    <p class="contact-block">
+      <a href="mailto:ag98@soas.ac.uk">ag98@soas.ac.uk</a>
+    </p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>&copy; <span id="year"></span> Adam George &middot; <a href="mailto:ag98@soas.ac.uk">ag98@soas.ac.uk</a></span>
+      <nav class="footer-profiles" aria-label="Profiles and academic identifiers">
+        <a href="https://scholar.google.com/citations?user=ryYi6vgAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
+        <a href="https://orcid.org/0009-0004-4148-1864" target="_blank" rel="noopener">ORCID</a>
+        <a href="https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=9236712" target="_blank" rel="noopener">SSRN</a>
+        <a href="https://www.linkedin.com/in/adam-george-56853b10b/" target="_blank" rel="noopener">LinkedIn</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="nav.js"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

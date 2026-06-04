@@ -1,0 +1,14 @@
+# Local tooling / editor config (not part of the published site)
+.claude/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# LaTeX build artifacts (the CV is published as Adam-George-CV.pdf)
+*.aux
+*.log
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz

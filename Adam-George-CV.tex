@@ -1,0 +1,299 @@
+%% GENERATED FROM cv.html BY build_cv.py -- DO NOT EDIT BY HAND.
+%% Edit cv.html (the website CV) and re-run: python build_cv.py
+\documentclass[10pt, letterpaper]{article}
+
+\usepackage[
+    ignoreheadfoot, top=2 cm, bottom=2 cm, left=2 cm, right=2 cm, footskip=1.0 cm,
+]{geometry}
+\usepackage{titlesec}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage[dvipsnames]{xcolor}
+\definecolor{primaryColor}{RGB}{0, 79, 144}
+\usepackage{enumitem}
+\usepackage{fontawesome5}
+\usepackage{amsmath}
+\usepackage[
+    pdftitle={Adam George's CV},
+    pdfauthor={Adam George},
+    pdfcreator={LaTeX from cv.html via build_cv.py},
+    colorlinks=true,
+    urlcolor=primaryColor
+]{hyperref}
+\usepackage[pscoord]{eso-pic}
+\usepackage{calc}
+\usepackage{bookmark}
+\usepackage{lastpage}
+\usepackage{changepage}
+\usepackage{paracol}
+\usepackage{ifthen}
+\usepackage{needspace}
+\usepackage{iftex}
+
+\ifPDFTeX
+    \input{glyphtounicode}
+    \pdfgentounicode=1
+    \usepackage[utf8]{inputenc}
+    \usepackage{lmodern}
+\fi
+
+\AtBeginEnvironment{adjustwidth}{\partopsep0pt}
+\pagestyle{empty}
+\setcounter{secnumdepth}{0}
+\setlength{\parindent}{0pt}
+\setlength{\topskip}{0pt}
+\setlength{\columnsep}{0cm}
+\makeatletter
+\let\ps@customFooterStyle\ps@plain
+\patchcmd{\ps@customFooterStyle}{\thepage}{
+    \color{gray}\textit{\small Adam George - Page \thepage{} of \pageref*{LastPage}}
+}{}{}
+\makeatother
+\pagestyle{customFooterStyle}
+
+\titleformat{\section}{\needspace{4\baselineskip}\bfseries\large}{}{0pt}{}[\vspace{1pt}\titlerule]
+\titlespacing{\section}{-1pt}{0.3 cm}{0.2 cm}
+
+\renewcommand\labelitemi{$\circ$}
+\newenvironment{highlights}{
+    \begin{itemize}[topsep=0.10 cm, parsep=0.10 cm, partopsep=0pt, itemsep=0pt, leftmargin=0.4 cm + 10pt]
+}{
+    \end{itemize}
+}
+
+\newenvironment{onecolentry}{
+    \begin{adjustwidth}{0.2 cm + 0.00001 cm}{0.2 cm + 0.00001 cm}
+}{
+    \end{adjustwidth}
+}
+
+\newenvironment{twocolentry}[2][]{
+    \onecolentry
+    \def\secondColumn{#2}
+    \setcolumnwidth{\fill, 4.5 cm}
+    \begin{paracol}{2}
+}{
+    \switchcolumn \raggedleft \secondColumn
+    \end{paracol}
+    \endonecolentry
+}
+
+\newenvironment{threecolentry}[2]{
+    \onecolentry
+    \def\secondColumn{#1}
+    \def\thirdColumn{#2}
+    \setcolumnwidth{\fill, 6cm, 6cm}
+    \begin{paracol}{3}
+}{
+    \switchcolumn \raggedleft \secondColumn
+    \switchcolumn \raggedleft \thirdColumn
+    \end{paracol}
+    \endonecolentry
+}
+
+\newenvironment{header}{
+    \setlength{\topsep}{0pt}\par\kern\topsep\centering\linespread{1.5}
+}{
+    \par\kern\topsep
+}
+
+\newcommand{\placelastupdatedtext}{
+  \AddToShipoutPictureFG*{
+    \put(\LenToUnit{\paperwidth-2 cm-0.2 cm+0.05cm}, \LenToUnit{\paperheight-1.0 cm}){\vtop{{\null}\makebox[0pt][c]{
+        \small\color{gray}\textit{Last updated in June 2026}\hspace{\widthof{Last updated in June 2026}}
+    }}}
+  }
+}
+
+\let\hrefWithoutArrow\href
+\renewcommand{\href}[2]{\hrefWithoutArrow{#1}{\ifthenelse{\equal{#2}{}}{ }{#2 }\raisebox{.15ex}{\footnotesize \faExternalLink*}}}
+
+\begin{document}
+    \newcommand{\AND}{\unskip\cleaders\copy\ANDbox\hskip\wd\ANDbox\ignorespaces}
+    \newsavebox\ANDbox
+    \sbox\ANDbox{}
+
+    \placelastupdatedtext
+    \begin{header}
+        \textbf{\fontsize{24 pt}{24 pt}\selectfont Adam George}
+
+        \vspace{0.1 cm}
+
+        \normalsize
+        \mbox{\hrefWithoutArrow{mailto:ag98@soas.ac.uk}{\color{black}{\footnotesize\faEnvelope[regular]}\hspace*{0.13cm}ag98@soas.ac.uk}}%
+        \kern 0.25 cm%
+        \AND%
+        \kern 0.25 cm%
+        \mbox{\hrefWithoutArrow{https://linkedin.com/in/adam-george-56853b10b}{\color{black}{\footnotesize\faLinkedinIn}\hspace*{0.13cm}adamgeorge}}%
+        \kern 0.25 cm%
+        \AND%
+        \kern 0.25 cm%
+        \mbox{\hrefWithoutArrow{https://scholar.google.com/citations?user=ryYi6vgAAAAJ}{\color{black}{\footnotesize\faGraduationCap}\hspace*{0.13cm}Google Scholar}}%
+        \kern 0.25 cm%
+        \AND%
+        \kern 0.25 cm%
+        \mbox{\hrefWithoutArrow{https://orcid.org/0009-0004-4148-1864}{\color{black}{\footnotesize\faOrcid}\hspace*{0.13cm}0009-0004-4148-1864}}%
+    \end{header}
+
+    \vspace{0.3 cm}
+
+    I am an economist with an interest in policy relevant macroeconomic research. I have employed macroeconomic modelling to study the impact of different policy approaches, with a particular focus on environmental policies, and their economic, financial and ecological impacts.
+
+
+    \section{Publications}
+        \begin{onecolentry}\textbf{Published}\end{onecolentry}
+        \vspace{0.10 cm}
+        \begin{onecolentry}
+        \begin{highlights}
+            \item Yates, CA., George, A., Jordana, A., Smith, CA., Duncan, AB., Zygalakis, KC. (2020). \href{https://royalsocietypublishing.org/doi/10.1098/rsif.2020.0563}{The blending region hybrid framework for the simulation of stochastic reaction-diffusion processes}, \textbf{Journal of the Royal Society Interface}, 17 (171): 20200563.
+        \end{highlights}
+        \end{onecolentry}
+        \vspace{0.10 cm}
+        \begin{onecolentry}\textbf{Under Review}\end{onecolentry}
+        \vspace{0.10 cm}
+        \begin{onecolentry}
+        \begin{highlights}
+            \item George, A., Dafermos, Y. (2026). \href{https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6588778}{Evaluating climate policy mixes in the UK: an E-SFC approach}, SSRN 6588778.
+            \item George, A., Dafermos, Y. (2026). \href{https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6541398}{Green fiscal policy in the UK: a scenario analysis}, SSRN 6541398.
+        \end{highlights}
+        \end{onecolentry}
+        \vspace{0.10 cm}
+        \begin{onecolentry}\textbf{Working Papers}\end{onecolentry}
+        \vspace{0.10 cm}
+        \begin{onecolentry}
+        \begin{highlights}
+            \item George, A., Pratas, P., Dafermos, Y. (2025). \href{https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5790764}{Deriving the accounting structure of country-specific SFC models: a step-by-step approach}, SSRN 5790764.
+            \item George, A. (2022). \href{https://www.soas.ac.uk/sites/default/files/2022-10/economics-swp005.pdf}{How can green industrial policy be used to support a low-carbon energy transition?}
+        \end{highlights}
+        \end{onecolentry}
+        \vspace{0.10 cm}
+
+    \section{Research Grants}
+        \begin{twocolentry}{\textit{2024–2026}}
+            Developing an ecological macroeconomic model for the Bank of Albania. Principal Investigator: Yannis Dafermos; Co-Investigator: Adam George. Funder: Geneva Graduate Institute / Swiss Secretariat for Economic Affairs (BCC programme).
+        \end{twocolentry}
+        \vspace{0.10 cm}
+
+    \section{Work Experience}
+        \begin{twocolentry}{\textit{January 2026 – present}}
+            \textbf{Independent Macroeconomic Researcher} \\ Building on my research background in macroeconomics and modelling, I carry out research assignments for international institutions. Ongoing projects include the development and calibration of macroeconomic models, with associated capacity building, for Bangko Sentral ng Pilipinas (the central bank of the Philippines) and the Bank of Albania (the central bank of Albania); and modelling the macroeconomic effects of pandemics, in collaboration with Imperial College London and Ateneo de Manila University.
+        \end{twocolentry}
+        \vspace{0.10 cm}
+        \begin{twocolentry}{\textit{September 2023 – April 2024}}
+            \textbf{Graduate Teaching Assistant, Macroeconomic Analysis} \\ \textit{SOAS, University of London} \\ During the third year of my PhD, I worked as a graduate teaching assistant (GTA) at SOAS, delivering classes for the Macroeconomic Analysis course.
+        \end{twocolentry}
+        \vspace{0.10 cm}
+        \begin{twocolentry}{\textit{March 2023 – April 2023}}
+            \textbf{Research Assistant} \\ \textit{SOAS, University of London} \\ I carried out a short research assistant role for the SOAS College of Development, Economics and Finance, conducting a review of quantitative postgraduate modules across the college.
+        \end{twocolentry}
+        \vspace{0.10 cm}
+        \begin{twocolentry}{\textit{September 2022 – April 2023}}
+            \textbf{Graduate Teaching Assistant, Mathematics for Economists} \\ \textit{SOAS, University of London} \\ During the second year of my PhD, I worked as a graduate teaching assistant (GTA) at SOAS, delivering classes for the Introductory Mathematics for Economists and Mathematics for Economists courses.
+        \end{twocolentry}
+        \vspace{0.10 cm}
+        \begin{twocolentry}{\textit{January 2020 – August 2022}}
+            \textbf{Private Tutor, Mathematics} \\ \textit{Self-employed} \\ Alongside work and study, I worked part-time as a private tutor teaching mathematics to several students, primarily focusing on secondary-school exams including A-level and GCSE preparation.
+        \end{twocolentry}
+        \vspace{0.10 cm}
+        \begin{twocolentry}{\textit{September 2019 – September 2020}}
+            \textbf{Consulting Analyst} \\ \textit{Deloitte} \\ I worked as a consulting analyst at Deloitte on public-sector consulting projects.
+        \end{twocolentry}
+        \vspace{0.10 cm}
+        \begin{twocolentry}{\textit{January 2018 – May 2019}}
+            \textbf{Teaching Assistant} \\ \textit{University of Bath} \\ During my studies at the University of Bath, I worked part-time as a teaching assistant for the Programming and Discrete Mathematics (XX10190) course, running sessions for students.
+        \end{twocolentry}
+        \vspace{0.10 cm}
+        \begin{twocolentry}{\textit{June 2018 – August 2018}}
+            \textbf{Summer Research Student} \\ \textit{Institute of Mathematical Innovation, University of Bath} \\ During the summer before my final year at university, I carried out 10 weeks of funded mathematical research, developing hybrid blending models for particle reaction-diffusion equations.
+        \end{twocolentry}
+        \vspace{0.10 cm}
+        \begin{twocolentry}{\textit{September 2016 – September 2017}}
+            \textbf{Industrial Placement Student, Consulting} \\ \textit{Deloitte} \\ I spent the third year of my degree on a placement scheme working as a consultant at Deloitte UK. The placement lasted 12 months.
+        \end{twocolentry}
+        \vspace{0.10 cm}
+
+    \section{Education}
+        \begin{twocolentry}{\textit{September 2021 – February 2026}}
+            \textbf{PhD in Economics} \\ \textit{SOAS, University of London} \\ I undertook a PhD at SOAS, during which I developed an ecological macrofinancial model for the UK and presented my thesis titled “Assessing Climate Policies in the UK: A Macro-financial Modelling approach”.
+        \end{twocolentry}
+        \vspace{0.10 cm}
+        \begin{twocolentry}{\textit{October 2020 – September 2021}}
+            \textbf{Master of Science in Economics} \\ \textit{SOAS, University of London} \\ Grade: Distinction. My master's dissertation received a mark of 80\% and was published in the SOAS student working paper series.
+        \end{twocolentry}
+        \vspace{0.10 cm}
+        \begin{twocolentry}{\textit{October 2014 – July 2019}}
+            \textbf{Master of Mathematics (MMath)} \\ \textit{University of Bath} \\ Grade: First-class honours. In my final year I completed a master's project on modelling stochastic processes, achieving a mark of 85\%; the work has since been incorporated into a publication of which I am a co-author.
+        \end{twocolentry}
+        \vspace{0.10 cm}
+
+    \section{Presentations}
+        \begin{twocolentry}{\textit{January 2026}}
+            Evaluating climate policy mixes in the UK: an E-SFC approach, \textbf{3rd International Workshop on Empirical Stock-flow Consistent Modelling}, Cassino.
+        \end{twocolentry}
+        \vspace{0.10 cm}
+        \begin{twocolentry}{\textit{September 2025}}
+            Green fiscal policy in the UK: a scenario analysis, \textbf{University of Paris XIII}, Paris.
+        \end{twocolentry}
+        \vspace{0.10 cm}
+        \begin{twocolentry}{\textit{June 2025}}
+            Assessing climate policy mixes in the UK: an ecological stock-flow consistent approach, \textbf{18th Conference of the International Society for Ecological Economics and 11th International Degrowth Conference}, Oslo.
+        \end{twocolentry}
+        \vspace{0.10 cm}
+        \begin{twocolentry}{\textit{April 2025}}
+            Deriving the accounting structure of country-specific SFC models: a step-by-step approach, \textbf{The Fourth Nordic Post-Keynesian Conference}, Aalborg.
+        \end{twocolentry}
+        \vspace{0.10 cm}
+        \begin{twocolentry}{\textit{January 2025}}
+            Green fiscal policy in the UK: a scenario analysis, \textbf{Economic Policies in the Context of the Socio-Ecological Transition II}, London.
+        \end{twocolentry}
+        \vspace{0.10 cm}
+        \begin{twocolentry}{\textit{December 2024}}
+            DEFINE-UK: an ecological stock-flow consistent model for the UK, \textbf{Presentation at Bangko Sentral ng Pilipinas}, Remote.
+        \end{twocolentry}
+        \vspace{0.10 cm}
+        \begin{twocolentry}{\textit{November 2024}}
+            Green fiscal policy in an empirical UK E-SFC model, \textbf{Macroeconomic Challenges of the Green Transition II}, Pisa.
+        \end{twocolentry}
+        \vspace{0.10 cm}
+        \begin{twocolentry}{\textit{November 2024}}
+            Green fiscal policy in an empirical UK E-SFC model, \textbf{2nd International Workshop on Empirical Stock-flow Consistent Modelling}, Athens.
+        \end{twocolentry}
+        \vspace{0.10 cm}
+        \begin{twocolentry}{\textit{October 2024}}
+            Assessing climate policy mixes in the UK: an ecological stock-flow consistent approach, \textbf{28th FMM Conference}, Berlin.
+        \end{twocolentry}
+        \vspace{0.10 cm}
+        \begin{twocolentry}{\textit{October 2023}}
+            Green fiscal policy in an empirical UK E-SFC model, \textbf{27th FMM Conference}, Berlin.
+        \end{twocolentry}
+        \vspace{0.10 cm}
+
+    \section{Other Activities}
+        \begin{twocolentry}{\textit{September 2023 – present}}
+            Research Fellow at the SOAS \href{https://www.soas.ac.uk/research/centres-and-institutes/centre-sustainable-finance}{Centre for Sustainable Finance}.
+        \end{twocolentry}
+        \vspace{0.10 cm}
+
+    \section{Languages}
+        \begin{onecolentry}
+            \textbf{English}: Native speaker.
+        \end{onecolentry}
+        \vspace{0.10 cm}
+        \begin{onecolentry}
+            \textbf{Norwegian}: Intermediate.
+        \end{onecolentry}
+        \vspace{0.10 cm}
+
+    \section{Computing Skills}
+        \begin{threecolentry}{\begin{highlights}
+        \item MATLAB
+    \end{highlights}}{\begin{highlights}
+        \item LaTeX
+    \end{highlights}}
+        {\begin{highlights}
+        \item R
+    \end{highlights}}
+        \end{threecolentry}
+        \vspace{0.10 cm}
+
+\end{document}
