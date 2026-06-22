@@ -209,9 +209,23 @@ def render_body(sections):
             elif block[0] == "entry":
                 e = block[1]
                 if e["date"]:
-                    out.append("        \\begin{twocolentry}{\\textit{%s}}\n            %s\n"
-                               "        \\end{twocolentry}\n        \\vspace{0.10 cm}\n"
-                               % (e["date"], e["body"]))
+                    # Entries whose body is "Title \\ [Subtitle \\] Description"
+                    # (i.e. they have a bold heading line) get the full-width
+                    # heading layout: title + date on one line, body below.
+                    # Single-line dated entries keep the date in a right column.
+                    segs = [s for s in (s.strip() for s in e["body"].split("\\\\")) if s]
+                    if len(segs) >= 2:
+                        title = segs[0]
+                        if len(segs) >= 3:          # title \\ subtitle \\ description
+                            subtitle, desc = segs[1], " \\\\ ".join(segs[2:])
+                        else:                       # title \\ description (no subtitle)
+                            subtitle, desc = "", segs[1]
+                        out.append("        \\cventry{%s}{%s}{%s}{%s}\n        \\vspace{0.10 cm}\n"
+                                   % (e["date"], title, subtitle, desc))
+                    else:
+                        out.append("        \\begin{twocolentry}{\\textit{%s}}\n            %s\n"
+                                   "        \\end{twocolentry}\n        \\vspace{0.10 cm}\n"
+                                   % (e["date"], e["body"]))
                 else:
                     out.append("        \\begin{onecolentry}\n            %s\n"
                                "        \\end{onecolentry}\n        \\vspace{0.10 cm}\n"
@@ -340,6 +354,24 @@ PREAMBLE = r"""\documentclass[10pt, letterpaper]{article}
     \switchcolumn \raggedleft \thirdColumn
     \end{paracol}
     \endonecolentry
+}
+
+% Heading entry: bold title on the left with the date right-aligned on the same
+% line; the institution (subtitle) sits flush-left beneath it, and the
+% description is a justified paragraph at full width but slightly left-indented
+% to aid readability (mirrors the indented-description layout of the classic CV).
+% #1 = date, #2 = title, #3 = subtitle (may be empty), #4 = description.
+% \needspace keeps the header (and at least the first body line) from being
+% orphaned at the foot of a page; \\* bonds the subtitle to the title so the
+% two never split across a page break.
+\newcommand{\cventry}[4]{%
+    \needspace{3\baselineskip}%
+    \begin{onecolentry}%
+        #2\hfill\textit{#1}%
+        \ifthenelse{\equal{#3}{}}{}{\\*#3}%
+        \par
+        \ifthenelse{\equal{#4}{}}{}{\vspace{0.05 cm}{\leftskip=0.5cm #4\par}}%
+    \end{onecolentry}%
 }
 
 \newenvironment{header}{

@@ -91,6 +91,24 @@
     \endonecolentry
 }
 
+% Heading entry: bold title on the left with the date right-aligned on the same
+% line; the institution (subtitle) sits flush-left beneath it, and the
+% description is a justified paragraph at full width but slightly left-indented
+% to aid readability (mirrors the indented-description layout of the classic CV).
+% #1 = date, #2 = title, #3 = subtitle (may be empty), #4 = description.
+% \needspace keeps the header (and at least the first body line) from being
+% orphaned at the foot of a page; \\* bonds the subtitle to the title so the
+% two never split across a page break.
+\newcommand{\cventry}[4]{%
+    \needspace{3\baselineskip}%
+    \begin{onecolentry}%
+        #2\hfill\textit{#1}%
+        \ifthenelse{\equal{#3}{}}{}{\\*#3}%
+        \par
+        \ifthenelse{\equal{#4}{}}{}{\vspace{0.05 cm}{\leftskip=0.5cm #4\par}}%
+    \end{onecolentry}%
+}
+
 \newenvironment{header}{
     \setlength{\topsep}{0pt}\par\kern\topsep\centering\linespread{1.5}
 }{
@@ -174,56 +192,32 @@
         \end{twocolentry}
         \vspace{0.10 cm}
 
-    \section{Work Experience}
-        \begin{twocolentry}{\textit{January 2026 – present}}
-            \textbf{Independent Macroeconomic Researcher} \\ Building on my research background in macroeconomics and modelling, I carry out research assignments for international institutions. Ongoing projects include the development and calibration of macroeconomic models, with associated capacity building, for Bangko Sentral ng Pilipinas (the central bank of the Philippines) and the Bank of Albania (the central bank of Albania); and modelling the macroeconomic effects of pandemics, in collaboration with Imperial College London and Ateneo de Manila University.
-        \end{twocolentry}
+    \section{Education}
+        \cventry{September 2021 – June 2026}{\textbf{PhD in Economics}}{\textit{SOAS, University of London}}{I completed a PhD at SOAS, during which I developed an ecological macrofinancial model for the UK and completed my thesis, titled “Assessing Climate Policies in the UK: A Macrofinancial Modelling Approach”. I was awarded my PhD in June 2026.}
         \vspace{0.10 cm}
-        \begin{twocolentry}{\textit{September 2023 – April 2024}}
-            \textbf{Graduate Teaching Assistant, Macroeconomic Analysis} \\ \textit{SOAS, University of London} \\ During the third year of my PhD, I worked as a graduate teaching assistant (GTA) at SOAS, delivering classes for the Macroeconomic Analysis course.
-        \end{twocolentry}
+        \cventry{October 2020 – September 2021}{\textbf{Master of Science in Economics}}{\textit{SOAS, University of London}}{Grade: Distinction. My master's dissertation received a mark of 80\% and was published in the SOAS student working paper series.}
         \vspace{0.10 cm}
-        \begin{twocolentry}{\textit{March 2023 – April 2023}}
-            \textbf{Research Assistant} \\ \textit{SOAS, University of London} \\ I carried out a short research assistant role for the SOAS College of Development, Economics and Finance, conducting a review of quantitative postgraduate modules across the college.
-        \end{twocolentry}
-        \vspace{0.10 cm}
-        \begin{twocolentry}{\textit{September 2022 – April 2023}}
-            \textbf{Graduate Teaching Assistant, Mathematics for Economists} \\ \textit{SOAS, University of London} \\ During the second year of my PhD, I worked as a graduate teaching assistant (GTA) at SOAS, delivering classes for the Introductory Mathematics for Economists and Mathematics for Economists courses.
-        \end{twocolentry}
-        \vspace{0.10 cm}
-        \begin{twocolentry}{\textit{January 2020 – August 2022}}
-            \textbf{Private Tutor, Mathematics} \\ \textit{Self-employed} \\ Alongside work and study, I worked part-time as a private tutor teaching mathematics to several students, primarily focusing on secondary-school exams including A-level and GCSE preparation.
-        \end{twocolentry}
-        \vspace{0.10 cm}
-        \begin{twocolentry}{\textit{September 2019 – September 2020}}
-            \textbf{Consulting Analyst} \\ \textit{Deloitte} \\ I worked as a consulting analyst at Deloitte on public-sector consulting projects.
-        \end{twocolentry}
-        \vspace{0.10 cm}
-        \begin{twocolentry}{\textit{January 2018 – May 2019}}
-            \textbf{Teaching Assistant} \\ \textit{University of Bath} \\ During my studies at the University of Bath, I worked part-time as a teaching assistant for the Programming and Discrete Mathematics (XX10190) course, running sessions for students.
-        \end{twocolentry}
-        \vspace{0.10 cm}
-        \begin{twocolentry}{\textit{June 2018 – August 2018}}
-            \textbf{Summer Research Student} \\ \textit{Institute of Mathematical Innovation, University of Bath} \\ During the summer before my final year at university, I carried out 10 weeks of funded mathematical research, developing hybrid blending models for particle reaction-diffusion equations.
-        \end{twocolentry}
-        \vspace{0.10 cm}
-        \begin{twocolentry}{\textit{September 2016 – September 2017}}
-            \textbf{Industrial Placement Student, Consulting} \\ \textit{Deloitte} \\ I spent the third year of my degree on a placement scheme working as a consultant at Deloitte UK. The placement lasted 12 months.
-        \end{twocolentry}
+        \cventry{October 2014 – July 2019}{\textbf{Master of Mathematics (MMath)}}{\textit{University of Bath}}{Grade: First-class honours. In my final year I completed a master's project on modelling stochastic processes, achieving a mark of 85\%; the work has since been incorporated into a publication of which I am a co-author.}
         \vspace{0.10 cm}
 
-    \section{Education}
-        \begin{twocolentry}{\textit{September 2021 – February 2026}}
-            \textbf{PhD in Economics} \\ \textit{SOAS, University of London} \\ I undertook a PhD at SOAS, during which I developed an ecological macrofinancial model for the UK and presented my thesis titled “Assessing Climate Policies in the UK: A Macro-financial Modelling approach”.
-        \end{twocolentry}
+    \section{Work Experience}
+        \cventry{January 2026 – present}{\textbf{Research Consultant}}{}{Building on my research background in macroeconomics and modelling, I am carrying out several research assignments for international institutions. Ongoing projects include the development and calibration of macroeconomic models, with associated capacity building, for Bangko Sentral ng Pilipinas (the central bank of the Philippines) and the Bank of Albania (the central bank of Albania), in collaboration with SOAS University of London; and modelling the macroeconomic effects of pandemics, in collaboration with Imperial College London and Ateneo de Manila University.}
         \vspace{0.10 cm}
-        \begin{twocolentry}{\textit{October 2020 – September 2021}}
-            \textbf{Master of Science in Economics} \\ \textit{SOAS, University of London} \\ Grade: Distinction. My master's dissertation received a mark of 80\% and was published in the SOAS student working paper series.
-        \end{twocolentry}
+        \cventry{September 2023 – April 2024}{\textbf{Graduate Teaching Assistant, Macroeconomic Analysis}}{\textit{SOAS, University of London}}{During the third year of my PhD, I worked as a graduate teaching assistant (GTA) at SOAS, delivering classes for the Macroeconomic Analysis course.}
         \vspace{0.10 cm}
-        \begin{twocolentry}{\textit{October 2014 – July 2019}}
-            \textbf{Master of Mathematics (MMath)} \\ \textit{University of Bath} \\ Grade: First-class honours. In my final year I completed a master's project on modelling stochastic processes, achieving a mark of 85\%; the work has since been incorporated into a publication of which I am a co-author.
-        \end{twocolentry}
+        \cventry{March 2023 – April 2023}{\textbf{Research Assistant}}{\textit{SOAS, University of London}}{I carried out a short research assistant role for the SOAS College of Development, Economics and Finance, conducting a review of quantitative postgraduate modules across the college.}
+        \vspace{0.10 cm}
+        \cventry{September 2022 – April 2023}{\textbf{Graduate Teaching Assistant, Mathematics for Economists}}{\textit{SOAS, University of London}}{During the second year of my PhD, I worked as a graduate teaching assistant (GTA) at SOAS, delivering classes for the Introductory Mathematics for Economists and Mathematics for Economists courses.}
+        \vspace{0.10 cm}
+        \cventry{January 2020 – August 2022}{\textbf{Private Tutor, Mathematics}}{\textit{Self-employed}}{Alongside work and study, I worked part-time as a private tutor teaching mathematics to several students, primarily focusing on secondary-school exams including A-level and GCSE preparation.}
+        \vspace{0.10 cm}
+        \cventry{September 2019 – September 2020}{\textbf{Consulting Analyst}}{\textit{Deloitte}}{I worked as a consulting analyst at Deloitte on public-sector consulting projects.}
+        \vspace{0.10 cm}
+        \cventry{January 2018 – May 2019}{\textbf{Teaching Assistant}}{\textit{University of Bath}}{During my studies at the University of Bath, I worked part-time as a teaching assistant for the Programming and Discrete Mathematics (XX10190) course, running sessions for students.}
+        \vspace{0.10 cm}
+        \cventry{June 2018 – August 2018}{\textbf{Summer Research Student}}{\textit{Institute of Mathematical Innovation, University of Bath}}{During the summer before my final year at university, I carried out 10 weeks of funded mathematical research, developing hybrid blending models for particle reaction-diffusion equations.}
+        \vspace{0.10 cm}
+        \cventry{September 2016 – September 2017}{\textbf{Industrial Placement Student, Consulting}}{\textit{Deloitte}}{I spent the third year of my degree on a placement scheme working as a consultant at Deloitte UK. The placement lasted 12 months.}
         \vspace{0.10 cm}
 
     \section{Presentations}
